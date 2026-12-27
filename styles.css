@@ -348,6 +348,233 @@ button {
   background: #050a1e;
 }
 
+.hero-inner {
+  display: flex;
+  width: 100%;
+  max-width: 1400px;
+  gap: 80px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-left {
+  max-width: 560px;
+}
+
+.hero-eyebrow {
+  display: inline-block;
+  padding: 8px 16px;
+  background: rgba(56, 189, 248, 0.1);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sky);
+  margin-bottom: 24px;
+}
+
+.hero-left h1 {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 5.5vw, 4.2rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  color: #ffffff;
+}
+
+.hero-left .hero-sub {
+  margin: 0 0 24px;
+  font-size: clamp(1rem, 1.45vw, 1.05rem);
+  line-height: 1.6;
+  color: rgba(226, 232, 240, 0.88);
+}
+
+.hero-left .hero-availability {
+  display: inline-block;
+  padding: 6px 12px;
+  background: rgba(45, 212, 191, 0.1);
+  border: 1px solid rgba(45, 212, 191, 0.3);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--teal);
+  margin-bottom: 32px;
+}
+
+.hero-left .hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+.hero-right {
+  text-align: center;
+}
+
+.portrait-frame {
+  position: relative;
+  display: inline-block;
+}
+
+.portrait-img {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.2), 0 36px 60px rgba(2, 6, 23, 0.55);
+}
+
+.portrait-glow {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  padding: 8px;
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.18);
+}
+
+.portrait-tech-tags {
+  margin-top: 20px;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.tech-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: rgba(56, 189, 248, 0.15);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--sky);
+}
+
+.hero-profile {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(56, 189, 248, 0.08), transparent 60%),
+    var(--bg-navy);
+  border-top: 1px solid rgba(56, 189, 248, 0.12);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.12);
+  padding: 24px 0;
+  margin-top: -60px;
+  position: relative;
+  z-index: 10;
+}
+
+.hero-profile .container {
+  max-width: 1200px;
+}
+
+.profile-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.profile-name {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  grid-column: 1 / -1;
+}
+
+.profile-university {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.profile-degree {
+  font-size: 13px;
+  color: var(--teal);
+  margin-top: 4px;
+}
+
+.profile-status {
+  font-size: 12px;
+  color: var(--sky);
+  margin-top: 4px;
+}
+
+@media (max-width: 1024px) {
+  .hero-inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .hero-left,
+  .hero-right {
+    max-width: 100%;
+  }
+
+  .portrait-img {
+    width: 240px;
+    height: 240px;
+  }
+
+  .hero-profile {
+    padding: 16px 0;
+  }
+
+  .profile-info {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+    padding: 88px 0 48px;
+  }
+
+  .portrait-img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .hero-eyebrow {
+    font-size: 10px;
+  }
+
+  .hero-left h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+
+  .hero-left .hero-sub {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero-eyebrow {
+    padding: 6px 12px;
+    font-size: 9px;
+  }
+
+  .hero-left h1 {
+    font-size: clamp(1.75rem, 5.5vw, 2.75rem);
+  }
+
+  .portrait-img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .hero-profile {
+    padding: 12px 0;
+  }
+}
+
 .hero-bg-layer {
   position: absolute;
   inset: -4% 0 0;
@@ -1117,8 +1344,37 @@ button {
   object-fit: contain;
 }
 
+.card-media img.balanced {
+  object-fit: contain;
+  object-position: center center;
+  padding: 12px 18px;
+  background: linear-gradient(155deg, #1a2238, #0a1022);
+}
+
+.card-media img.dark-frame {
+  object-fit: contain;
+  object-position: center center;
+  padding: 20px 18px;
+  background: linear-gradient(180deg, #0d1528, #070d1a);
+  filter: drop-shadow(0 0 1px rgba(56, 189, 248, 0.2));
+}
+
 .project-card:hover .card-media img {
   transform: scale(1.045);
+}
+
+/* Ensure all cards maintain consistent proportions */
+.project-card {
+  min-height: 420px;
+}
+
+@media (max-width: 768px) {
+  .project-card {
+    min-height: auto;
+  }
+  .card-media {
+    min-height: 180px;
+  }
 }
 
 .media-scrim {

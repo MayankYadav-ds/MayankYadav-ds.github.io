@@ -157,9 +157,9 @@ const PROJECTS = [
     category: "web",
     categoryLabel: "Web & UI",
     language: "HTML · JavaScript",
-    image: "images/automata-dashboard.jpg",
-    imageClass: "light-plot",
-    imageAlt: "Interactive NFA to DFA conversion simulator showing side-by-side state graphs and string testing",
+    image: "images/project-automata-artwork.svg",
+    imageClass: "dark-frame",
+    imageAlt: "Futuristic NFA to DFA automata visualization with glowing state nodes, transition arrows, and subset construction on a midnight navy background",
     summary:
       "Interactive Theory of Computation simulator visualizing ε-closures, subset construction, transition tables, and live word tracing right in the browser.",
     details:
@@ -179,8 +179,9 @@ const PROJECTS = [
     category: "web",
     categoryLabel: "Web & UI",
     language: "TypeScript · React",
-    image: "images/project-wellness.png",
-    imageAlt: "Calming glowing warm peach sphere with concentric ripples representing guided breathing and wellness",
+    image: "images/project-mental-health-artwork.svg",
+    imageClass: "balanced",
+    imageAlt: "Premium digital mental wellness dashboard with violet and teal mood tracking, emotional health indicators, and wellness analytics on a midnight navy background",
     summary:
       "A soothing wellness interface exploring mood tracking, guided breathing rhythms, journaling, and an empathetic AI companion prototype.",
     details:

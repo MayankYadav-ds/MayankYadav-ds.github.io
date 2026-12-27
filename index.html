@@ -1,24 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#050a1e" />
+  <meta name="theme-color" content="#0a0a0a" />
   <meta name="description" content="Mayank Yadav — 3rd year CSE (Data Science) student building grounded RAG agents, ML pipelines, MLOps services, and calm interactive tools." />
-  <meta property="og:title" content="Mayank Yadav — Data Science & AI Engineering" />
-  <meta property="og:description" content="A starry-night portfolio showcasing Mayank Yadav's projects, live demos, goals, and engineering journey." />
-  <meta property="og:image" content="images/hero-sky-valley.jpg" />
+  <meta property="og:title" content="Mayank Yadav — Data Science &amp; AI Engineering" />
+  <meta property="og:description" content="A Swiss-edited portfolio showcasing Mayank Yadav's projects, live demos, goals, and engineering journey." />
   <title>Mayank Yadav — Data Science &amp; AI Portfolio</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+  <!-- Scroll progress indicator -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Sticky Translucent Glass Navbar -->
+  <!-- ── Sticky Swiss-Edit Navbar ──────────────────────────────────── -->
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
       <a class="brand" href="#home" aria-label="Mayank Yadav home">
@@ -27,32 +27,16 @@
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Primary">
-        <a href="#home">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></svg>
-          Home
-        </a>
-        <a href="#projects">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-          Projects
-        </a>
-        <a href="#goals">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-          Goals
-        </a>
-        <a href="#about">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-          Profile
-        </a>
-        <a href="#contact">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-          FAQ
-        </a>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#goals">Goals</a>
+        <a href="#about">Profile</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
         <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/mayank-yadav-ds06/" target="_blank" rel="noreferrer">LinkedIn</a>
         <button class="btn btn-white btn-sm" type="button" data-open-contact>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
           Contact
         </button>
         <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
@@ -63,405 +47,341 @@
   </header>
 
   <main>
-    <!-- Hero — Premium Personal Introduction with Profile Portrait -->
+
+    <!-- ── Hero — Swiss Editorial Introduction ──────────────────────── -->
     <section class="hero" id="home">
-      <div class="hero-bg-layer" id="hero-bg" aria-hidden="true"></div>
-      <div class="hero-vignette" aria-hidden="true"></div>
-      <canvas class="sky-canvas" id="hero-sky-canvas" aria-hidden="true"></canvas>
-
-      <div class="hero-inner">
-        <div class="hero-left">
-          <div class="hero-eyebrow">HELLO, I'M MAYANK YADAV</div>
-
-          <h1>Building thoughtful AI &amp; Data Science solutions.</h1>
-
-          <p class="hero-sub">
-            I'm a Computer Science student specializing in Data Science, interested in building practical AI systems, machine learning applications, and intelligent tools that solve real-world problems.
-          </p>
-
-          <div class="hero-availability">
-            <span>Open to Internships</span>
-          </div>
-
-          <div class="hero-cta-row">
-            <a href="#projects" class="btn btn-white btn-lg">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-              Explore My Projects
-            </a>
-            <a href="https://mayankyadav-ds.github.io/ai-resume-feedback/" class="btn btn-lg" target="_blank" rel="noreferrer">
-              View Resume
-            </a>
-            <a href="https://www.linkedin.com/in/mayank-yadav-ds06/" class="btn btn-lg" target="_blank" rel="noreferrer">
-              Contact Me
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-right">
-          <div class="portrait-frame">
-            <img
-              src="images/mayank-yadav-sharp.jpg"
-              alt="Portrait of Mayank Yadav"
-              class="portrait-img"
-            />
-            <div class="portrait-glow"></div>
-            <div class="portrait-tech-tags">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">SQL</span>
-              <span class="tech-tag">ML</span>
-              <span class="tech-tag">RAG</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Professional information beneath hero -->
-      <div class="hero-profile">
-        <div class="container">
-          <div class="profile-info">
-            <div class="profile-name">Mayank Yadav</div>
-            <div class="profile-university">Bennett University</div>
-            <div class="profile-degree">B.Tech, Computer Science • Data Science Specialization</div>
-            <div class="profile-status">3rd Year · Open to Internships 2027–2028</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Slim Tech Ecosystem Bar -->
-    <div class="ecosystem-bar">
-      <div class="container ecosystem-inner">
-        <a class="ecosystem-link" href="https://github.com/MayankYadav-ds?tab=repositories" target="_blank" rel="noreferrer">
-          Explore 14 repositories ↗
-        </a>
-        <div class="tech-wordmarks" aria-label="Core technologies">
-          <span>Python</span>
-          <span>C++</span>
-          <span>SQL</span>
-          <span>PyTorch</span>
-          <span>Scikit-learn</span>
-          <span>FastAPI</span>
-          <span>Qdrant</span>
-          <span>MLflow</span>
-          <span>React</span>
-          <span>Docker</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Interactive Showcase Split ("See my work in action") -->
-    <section class="section" id="showcase">
+      <div class="hero-bg"></div>
       <div class="container">
-        <div class="section-header-center reveal">
-          <div class="eyebrow">● Selected Highlights</div>
-          <h2 class="section-title">See my work in action</h2>
-          <p class="section-desc">Explore four flagship builds — from grounded RAG research agents to live web apps and IoT anomaly detection.</p>
+        <div class="hero-eyebrow">
+          HELLO, I'M MAYANK YADAV
         </div>
 
-        <div class="showcase-shell reveal">
-          <div class="showcase-tabs" id="showcase-tabs" role="tablist" aria-label="Flagship projects"></div>
+        <h1 class="hero-headline">
+          Building thoughtful AI &amp; Data Science solutions.
+        </h1>
 
-          <div class="showcase-stage">
-            <div class="showcase-window" id="showcase-window" role="tabpanel">
-              <div class="window-chrome">
-                <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
-                <span class="window-title" id="sc-file">enterprise-rag-agent</span>
-                <span class="window-status" id="sc-status">● Open Source</span>
-              </div>
-              <div class="window-media">
-                <img id="sc-img" src="images/proj-rag-agent.jpg" alt="Project visual preview" />
-              </div>
-              <div class="window-body">
-                <h3 id="sc-title">Enterprise Multi-Document RAG Agent</h3>
-                <p id="sc-desc">Grounded multi-document research assistant combining dense and BM25 hybrid retrieval, Qdrant indexing, cross-encoder reranking, and page-level citations.</p>
-                <div class="window-footer">
-                  <div class="tag-row" id="sc-tags"></div>
-                  <div class="action-group" id="sc-actions"></div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <p class="hero-sub">
+          I'm a Computer Science student specializing in Data Science at Bennett University.
+          I enjoy turning data and ideas into practical machine learning applications,
+          intelligent systems and reliable software.
+        </p>
+
+        <div class="availability">
+          OPEN TO INTERNSHIP OPPORTUNITIES
         </div>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+          <a href="https://github.com/MayankYadav-ds" class="btn btn-secondary">View GitHub</a>
+          <a href="mailto:?subject=Internship%20inquiry&amp;body=Hi%20Mayank,%0A%0AI%20saw%20your%20portfolio%20and..." class="btn btn-ghost">Contact Me</a>
+        </div>
+
+        <div class="tech-stack-small">
+          <span>Python</span><span>SQL</span><span>ML</span><span>RAG</span>
+        </div>
+      </div>
+
+      <div class="portrait-wrapper">
+        <img
+          src="images/mayank-yadav-sharp.jpg"
+          alt="Portrait of Mayank Yadav"
+        />
       </div>
     </section>
 
-    <!-- Complete Filterable Projects Gallery -->
-    <section class="section" id="projects" style="padding-top:20px;">
-      <div class="container">
-        <div class="section-header-split reveal">
-          <div>
-            <div class="eyebrow">● All Work</div>
-            <h2 class="section-title">Every project, linked &amp; real</h2>
-            <p class="section-desc">Each card opens its live app, design file, or GitHub repository — no dead links.</p>
-          </div>
-          <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter projects by category">
-            <button class="filter-btn active" type="button" data-filter="all">All (10)</button>
-            <button class="filter-btn" type="button" data-filter="ai">AI &amp; RAG</button>
-            <button class="filter-btn" type="button" data-filter="ml">ML &amp; Data</button>
-            <button class="filter-btn" type="button" data-filter="mlops">MLOps &amp; IoT</button>
-            <button class="filter-btn" type="button" data-filter="web">Web &amp; UI</button>
-          </div>
-        </div>
-
-        <div class="projects-grid" id="projects-grid"></div>
-      </div>
-    </section>
-
-    <!-- Deep-Navy Goals & Roadmap Section -->
-    <section class="section section-navy" id="goals">
-      <div class="container">
-        <div class="section-header-center reveal">
-          <div class="eyebrow">● My Goals</div>
-          <h2 class="section-title">From curiosity to production AI</h2>
-          <p class="section-desc">A focused path through computer science fundamentals, applied data science, and real-world engineering impact.</p>
-        </div>
-
-        <div class="roadmap-grid reveal">
-          <article class="roadmap-card">
-            <div class="roadmap-visual stage-1">
-              <div class="mini-repo-card">
-                <strong>bennett-university / cse-ds</strong>
-                <span>C++ · Python · SQL · Daily LeetCode</span>
-                <small style="color:#64748b">3rd Year Undergraduate · Batch 56</small>
-              </div>
-            </div>
-            <span class="roadmap-step">01 · Foundation</span>
-            <h3>Strong CS &amp; data roots</h3>
-            <p>Mastering Data Structures &amp; Algorithms in C++, statistical thinking, SQL modeling, and writing clean, testable code every day.</p>
-          </article>
-
-          <div class="roadmap-arrow" aria-hidden="true">
-            <svg viewBox="0 0 48 24" fill="none">
-              <path d="M2 12H42" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 4"/>
-              <path d="M36 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-
-          <article class="roadmap-card">
-            <div class="roadmap-visual stage-2">
-              <div class="mini-repo-card" style="border-color:rgba(45,212,191,0.32)">
-                <strong>ml-systems / rag-pipelines</strong>
-                <span style="color:#2dd4bf">Qdrant · FastAPI · MLflow · Docker</span>
-                <small style="color:#64748b">Evaluation, drift checks &amp; citations</small>
-              </div>
-            </div>
-            <span class="roadmap-step">02 · Right Now</span>
-            <h3>Building grounded systems</h3>
-            <p>Shipping end-to-end RAG assistants, dataset diagnostic tools, time-series research, and monitored MLOps pipelines in public.</p>
-          </article>
-
-          <div class="roadmap-arrow" aria-hidden="true">
-            <svg viewBox="0 0 48 24" fill="none">
-              <path d="M2 12H42" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 4"/>
-              <path d="M36 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-
-          <article class="roadmap-card">
-            <div class="roadmap-visual stage-3">
-              <div class="mini-repo-card" style="border-color:rgba(245,158,11,0.32)">
-                <strong>goal / 2026–2027</strong>
-                <span style="color:#fbbf24">Data Science &amp; AI Internships</span>
-                <small style="color:#64748b">Collaborate · Learn · Ship at scale</small>
-              </div>
-            </div>
-            <span class="roadmap-step">03 · Next Horizon</span>
-            <h3>Impactful internships</h3>
-            <p>Joining a thoughtful engineering team to solve real customer problems with reliable machine learning, retrieval systems, and analytics.</p>
-          </article>
-        </div>
-
-        <div class="roadmap-ctas reveal">
-          <a class="btn btn-white btn-lg" href="https://www.linkedin.com/in/mayank-yadav-ds06/" target="_blank" rel="noreferrer">
-            Connect on LinkedIn ↗
-          </a>
-          <button class="btn btn-lg" type="button" data-open-contact>
-            Send a message / Gmail
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Profile & Interactive Code Card Split -->
+    <!-- ── About Me ──────────────────────────────────────────────────── -->
     <section class="section" id="about">
       <div class="container">
-        <div class="profile-split reveal">
-          <div>
-            <div class="eyebrow">● Profile</div>
-            <h2 class="section-title">The person behind the code</h2>
-
-            <div class="portrait-card">
-              <div class="portrait-ring">
-                <img src="images/mayank-yadav-sharp.jpg" alt="Portrait of Mayank Yadav" />
-              </div>
-              <div class="portrait-identity">
-                <h3>Mayank Yadav</h3>
-                <p>B.Tech CSE (Data Science) · Bennett University, India</p>
-              </div>
-            </div>
-
-            <p class="section-desc">
-              I learn fastest by building real things, measuring them honestly, and improving the next iteration. Whether it's grounding an LLM with page-level citations, profiling messy CSVs in DataGenome, or reducing food-waste error in an MLOps loop, I care about clarity over hype.
-            </p>
-
-            <div class="profile-stats">
-              <div class="stat-tile">
-                <strong>14+</strong>
-                <span>Public GitHub repositories</span>
-              </div>
-              <div class="stat-tile">
-                <strong>3rd Yr</strong>
-                <span>CSE — Data Science track</span>
-              </div>
-              <div class="stat-tile">
-                <strong>-47%</strong>
-                <span>Reported MAE drop in MP146 v2</span>
-              </div>
-              <div class="stat-tile">
-                <strong>Open</strong>
-                <span>Internships &amp; collaborations</span>
-              </div>
-            </div>
-
-            <div class="action-group">
-              <a class="btn btn-white" href="https://github.com/MayankYadav-ds" target="_blank" rel="noreferrer">GitHub Profile ↗</a>
-              <a class="btn" href="https://www.linkedin.com/in/mayank-yadav-ds06/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            </div>
-          </div>
-
-          <div class="code-card" aria-label="Interactive profile code snippet">
-            <div class="code-tabs">
-              <div class="code-tab-group" role="tablist" aria-label="Code language">
-                <button class="code-tab active" type="button" data-code-tab="py">Python</button>
-                <button class="code-tab" type="button" data-code-tab="ts">TypeScript</button>
-                <button class="code-tab" type="button" data-code-tab="sh">cURL / CLI</button>
-              </div>
-              <button class="copy-code-btn" type="button" id="copy-code-btn">Copy</button>
-            </div>
-            <div class="code-file-bar">
-              <span id="code-filename">mayank_profile.py</span>
-              <span>read-only · verified</span>
-            </div>
-            <pre class="code-pre" id="code-pre"></pre>
-          </div>
-        </div>
-
-        <!-- 3-Column Minimal Value Pillars -->
-        <div class="pillars-grid reveal" style="margin-top:84px;">
-          <div class="pillar">
-            <div class="pillar-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-            </div>
-            <h3>Evidence over hype</h3>
-            <p>From citation-verified RAG responses to documented dataset caveats, I publish honest metrics and real limits alongside every build.</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-            </div>
-            <h3>Reproducible pipelines</h3>
-            <p>Structured experiments, versioned configs, FastAPI endpoints, Docker previews, and automated checks that make work easy to run and review.</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/></svg>
-            </div>
-            <h3>Calm, human UI</h3>
-            <p>Good engineering deserves a thoughtful interface — whether helping a student review a resume or turning NFA closures into clear visuals.</p>
+        <div class="about-card">
+          <h3>A little about my approach</h3>
+          <p>
+            I am a Data Science student interested in building systems that connect
+            analytical thinking with practical software engineering. My work spans
+            machine learning, predictive analytics, data quality, computer vision
+            and retrieval-augmented generation. I enjoy understanding problems
+            deeply, experimenting with solutions and turning successful experiments
+            into usable applications.
+          </p>
+          <div class="skills-list">
+            <span>Python</span><span>SQL</span><span>C++</span><span>JavaScript</span>
+            <span>Machine Learning</span><span>Data Visualization</span>
+            <span>RAG Systems</span><span>MLOps</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Hub & Filterable FAQ Split -->
-    <section class="section" id="contact" style="padding-top:36px;">
+    <!-- ── Technical Skills ──────────────────────────────────────────── -->
+    <section class="section" id="skills">
       <div class="container">
-        <div class="faq-split reveal">
-          <div>
-            <div class="eyebrow">● Connect &amp; FAQ</div>
-            <h2 class="section-title">Let's talk ideas, roles &amp; code</h2>
-            <p class="section-desc">Reach out directly on LinkedIn, explore my GitHub, or open the Gmail contact panel for opportunities and collaborations.</p>
+        <div class="grid-col-2">
+          <div class="section-header">
+            <h2>Technical Skills</h2>
+          </div>
+          <div class="skills-list">
+            <h3>Programming</h3>
+            <span>Python</span><span>SQL</span><span>C++</span><span>JavaScript</span>
+            <span>TypeScript</span>
+            <h3>Data Science</h3>
+            <span>NumPy</span><span>Pandas</span><span>Scikit-learn</span>
+            <span>Data Visualization</span><span>Statistical Analysis</span>
+            <h3>Machine Learning</h3>
+            <span>Classification</span><span>Regression</span><span>Model Evaluation</span>
+            <span>Feature Engineering</span><span>Cross-validation</span>
+            <h3>AI &amp; NLP</h3>
+            <span>Natural Language Processing</span><span>Retrieval-Augmented Generation</span>
+            <span>Embeddings</span><span>Vector Search</span>
+            <h3>Tools &amp; Engineering</h3>
+            <span>Git</span><span>GitHub</span><span>FastAPI</span><span>Docker</span>
+            <span>MLflow</span><span>Qdrant</span><span>React</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="contact-cards">
-              <button class="contact-tile" type="button" data-open-contact>
-                <div class="contact-tile-left">
-                  <div class="contact-icon amber">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-                  </div>
-                  <div>
-                    <strong>Gmail / Direct Message</strong>
-                    <small id="gmail-card-label">Open email &amp; message composer</small>
-                  </div>
-                </div>
-                <span class="contact-arrow">→</span>
+    <!-- ── Featured Projects ─────────────────────────────────────────── -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="projects-intro">
+          <h2>Featured Projects</h2>
+          <p>Selected projects that demonstrate my approach to building reliable AI and data systems.</p>
+        </div>
+
+        <div class="grid grid-col-2">
+          <!-- Project 1: Enterprise RAG Agent -->
+          <article class="project-card">
+            <div class="image">
+              <img
+                src="images/proj-rag-agent.jpg"
+                alt="Enterprise RAG Agent document retrieval with citations"
+              />
+            </div>
+            <div class="content">
+              <h4>Enterprise Multi-Document RAG Agent</h4>
+              <p>
+                Grounded multi-document research assistant combining dense and BM25
+                hybrid retrieval, Qdrant indexing, cross-encoder reranking, and
+                page-level citations.
+              </p>
+              <div class="meta">
+                <span>AI &amp; RAG</span>
+                <a href="https://github.com/MayankYadav-ds/enterprise-rag-agent" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Resume Studio -->
+          <article class="project-card">
+            <div class="image">
+              <img
+                src="images/proj-resume-studio.jpg"
+                alt="Resume Studio Promptlytics web app"
+              />
+            </div>
+            <div class="content">
+              <h4>Resume Studio · Promptlytics</h4>
+              <p>
+                Privacy-first resume feedback and gap analysis app for placement prep.
+                Runs in the browser with local skill parsing, prompt lab export, and
+                optional on-device SmolLM2.
+              </p>
+              <div class="meta">
+                <span>AI · Live Web App</span>
+                <a href="https://github.com/MayankYadav-ds/ai-resume-feedback" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid grid-col-2">
+          <!-- Project 3: DataGenome -->
+          <article class="project-card">
+            <div class="image">
+              <img
+                src="images/proj-datagenome.jpg"
+                alt="DataGenome data profiling and diagnostics"
+              />
+            </div>
+            <div class="content">
+              <h4>DataGenome</h4>
+              <p>
+                Debug the data, not just the model. Local CSV profiler and reproducible
+                ML diagnostics platform uncovering properties that explain model failures.
+              </p>
+              <div class="meta">
+                <span>ML &amp; Data</span>
+                <a href="https://github.com/MayankYadav-ds/DataGenome" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Water Leak IoT -->
+          <article class="project-card">
+            <div class="image">
+              <img
+                src="images/proj-water-leak.jpg"
+                alt="Smart Water Leakage Detection IoT"
+              />
+            </div>
+            <div class="content">
+              <h4>Smart Water Leakage Detection</h4>
+              <p>
+                ESP32 prototype with anomaly detection ML model. Python package for
+                sensor data analysis and real-time leakage alerts.
+              </p>
+              <div class="meta">
+                <span>MLOps &amp; IoT</span>
+                <a href="https://github.com/MayankYadav-ds/Water-Leakage-Detection-IoT" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid grid-col-2">
+          <!-- Project 5: Food Waste -->
+          <article class="project-card">
+            <div class="image">
+              <img
+                src="images/food-waste-results.svg"
+                alt="Food waste prediction results"
+              />
+            </div>
+            <div class="content">
+              <h4>Hostel Mess Food Waste Prediction</h4>
+              <p>
+                Chronological evaluation MAE improved from 9.28 kg to 4.91 kg using
+                time-based evaluation and MLOps workflow with experiment tracking.
+              </p>
+              <div class="meta">
+                <span>MLOps</span>
+                <a href="https://github.com/MayankYadav-ds/MP146-Hostel-Mess-Food-Waste-Prediction" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Automata -->
+          <article class="project-card">
+            <div class="image">
+              <img
+                src="images/project-automata-artwork.svg"
+                alt="Automata NFA to DFA simulator"
+              />
+            </div>
+            <div class="content">
+              <h4>Automata NFA → DFA Simulator</h4>
+              <p>
+                Interactive NFA to DFA conversion visualizer with epsilon closures,
+                transition tables and word tracing over finite automata.
+              </p>
+              <div class="meta">
+                <span>Web &amp; UI</span>
+                <a href="https://github.com/MayankYadav-ds/Automata-NFA-to-DFA-Simulation" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid grid-col-2">
+          <!-- Project 7: Mental Health UI -->
+          <article class="project-card">
+            <div class="image">
+              <img
+                src="images/project-mental-health-artwork.svg"
+                alt="Mental Wellness UI dashboard"
+              />
+            </div>
+            <div class="content">
+              <h4>Mental Wellness UI</h4>
+              <p>
+                Soothing digital mental wellness dashboard with mood tracking, guided
+                breathing rhythms, journaling and an empathetic AI companion prototype.
+              </p>
+              <div class="meta">
+                <span>ML &amp; Wellness</span>
+                <a href="https://github.com/MayankYadav-ds/Interactive-Mental-Health-UI" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8: Multi-Crop Plant Disease -->
+          <article class="project-card">
+            <div class="image">
+              <img
+                src="images/proj-water-leak.jpg"
+                alt="Multi-crop plant disease detection"
+              />
+            </div>
+            <div class="content">
+              <h4>Multi-Crop Plant Disease Detection</h4>
+              <p>
+                Plant leaf imagery with disease classification and severity estimation
+                using MobileNetV3-Small across multiple crop categories.
+              </p>
+              <div class="meta">
+                <span>ML</span>
+                <a href="https://github.com/MayankYadav-ds/Multi-crop-diseases_detection" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Goals & Roadmap ────────────────────────────────────────────── -->
+    <section class="section" id="goals">
+      <div class="container">
+        <div class="goals-grid">
+          <div class="goal-card">
+            <h4>Strong CS &amp; Data Roots</h4>
+            <p>Mastering Data Structures &amp; Algorithms in C++, statistical thinking, SQL modeling, and writing clean, testable code every day.</p>
+          </div>
+          <div class="goal-card">
+            <h4>Building Grounded Systems</h4>
+            <p>Shipping end-to-end RAG assistants, dataset diagnostic tools, time-series research, and monitored MLOps pipelines in public.</p>
+          </div>
+          <div class="goal-card">
+            <h4>Impactful Internships</h4>
+            <p>Joining a thoughtful engineering team to solve real customer problems with reliable machine learning, retrieval systems, and analytics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact ────────────────────────────────────────────────────── -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <h2>Let's talk ideas, roles &amp; code</h2>
+            <p>Reach out directly on LinkedIn, explore my GitHub, or open the contact panel for opportunities and collaborations.</p>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="https://www.linkedin.com/in/mayank-yadav-ds06/" target="_blank" rel="noreferrer">
+                Connect on LinkedIn ↗
+              </a>
+              <button class="btn btn-white" type="button" data-open-contact>
+                Gmail / Message →
               </button>
-
-              <a class="contact-tile" href="https://www.linkedin.com/in/mayank-yadav-ds06/" target="_blank" rel="noreferrer">
-                <div class="contact-tile-left">
-                  <div class="contact-icon">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-                  </div>
-                  <div>
-                    <strong>LinkedIn</strong>
-                    <small>linkedin.com/in/mayank-yadav-ds06</small>
-                  </div>
-                </div>
-                <span class="contact-arrow">↗</span>
-              </a>
-
-              <a class="contact-tile" href="https://github.com/MayankYadav-ds" target="_blank" rel="noreferrer">
-                <div class="contact-tile-left">
-                  <div class="contact-icon teal">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
-                  </div>
-                  <div>
-                    <strong>GitHub</strong>
-                    <small>github.com/MayankYadav-ds · 14 repos</small>
-                  </div>
-                </div>
-                <span class="contact-arrow">↗</span>
-              </a>
             </div>
           </div>
 
           <div>
-            <div class="faq-tabs" id="faq-tabs" role="tablist" aria-label="FAQ categories">
-              <button class="faq-tab active" type="button" data-faq-cat="all">All</button>
-              <button class="faq-tab" type="button" data-faq-cat="roles">Internships</button>
-              <button class="faq-tab" type="button" data-faq-cat="projects">Projects</button>
-              <button class="faq-tab" type="button" data-faq-cat="stack">Tech Stack</button>
-            </div>
-            <div id="faq-list"></div>
+            <h3>Quick links</h3>
+            <ul class="quick-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#goals">Goals</a></li>
+              <li><a href="#about">Profile</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Bottom Starry Horizon CTA Banner -->
-    <section class="horizon-cta">
-      <canvas class="sky-canvas" id="banner-sky-canvas" aria-hidden="true"></canvas>
-      <div class="container horizon-cta-inner reveal">
-        <div class="celestial-emblem" style="margin-inline:auto;" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none">
-            <path d="M18 4l2.4 7.6L28 14l-7.6 2.4L18 24l-2.4-7.6L8 14l7.6-2.4L18 4z" fill="#fef3c7"/>
-            <circle cx="27" cy="26" r="2.2" fill="#38bdf8"/>
-            <circle cx="9" cy="9" r="1.6" fill="#a5b4fc"/>
-          </svg>
-        </div>
-        <h2>What should we build together?</h2>
-        <p>Always glad to chat about data science internships, RAG systems, open-source ideas, or interesting problems under a quiet sky.</p>
-        <div class="hero-cta-row" style="margin-bottom:0;">
-          <a class="btn btn-white btn-lg" href="https://www.linkedin.com/in/mayank-yadav-ds06/" target="_blank" rel="noreferrer">
-            Say hello on LinkedIn ↗
-          </a>
-          <button class="btn btn-lg" type="button" data-open-contact>
-            Gmail / Message →
-          </button>
-        </div>
-      </div>
-    </section>
   </main>
 
+  <!-- ── Footer ──────────────────────────────────────────────────────── -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -487,9 +407,8 @@
           <h4>Featured Work</h4>
           <ul>
             <li><a href="https://mayankyadav-ds.github.io/ai-resume-feedback/" target="_blank" rel="noreferrer">Resume Studio (Live) ↗</a></li>
-            <li><a href="https://github.com/MayankYadav-ds/enterprise-rag-agent" target="_blank" rel="noreferrer">Enterprise RAG Agent ↗</a></li>
-            <li><a href="https://github.com/MayankYadav-ds/DataGenome" target="_blank" rel="noreferrer">DataGenome ↗</a></li>
-            <li><a href="https://github.com/MayankYadav-ds/Water-Leakage-Detection-IoT" target="_blank" rel="noreferrer">Water Leak IoT ↗</a></li>
+            <li><a href="https://github.com/MayankYadav-ds?tab=repositories" target="_blank" rel="noreferrer">Explore Repositories ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/mayank-yadav-ds06/" target="_blank" rel="noreferrer">LinkedIn ↗</a></li>
           </ul>
         </div>
 
@@ -506,18 +425,15 @@
 
       <div class="footer-bottom">
         <span>© 2026 Mayank Yadav · Hosted on GitHub Pages</span>
-        <span>Built with curiosity, HTML, CSS &amp; living canvas starlight</span>
+        <span>Built with curiosity, Swiss-edited HTML, CSS &amp; living architecture</span>
       </div>
     </div>
   </footer>
 
-  <!-- Project Deep-Dive Modal -->
+  <!-- ── Project Detail Modal ──────────────────────────────────────── -->
   <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pm-title">
     <div class="modal-card">
-      <div class="modal-top">
-        <span class="composer-response-tag" id="pm-category">PROJECT</span>
-        <button class="modal-close" type="button" data-close-modal="project-modal" aria-label="Close project preview">✕</button>
-      </div>
+      <button class="modal-close" type="button" data-close-modal="project-modal" aria-label="Close project preview">✕</button>
       <div class="modal-media" id="pm-media"></div>
       <div class="modal-body">
         <h3 id="pm-title"></h3>
@@ -529,7 +445,7 @@
     </div>
   </div>
 
-  <!-- Contact / Gmail Modal -->
+  <!-- ── Contact / Gmail Modal ──────────────────────────────────────── -->
   <div class="modal-backdrop" id="contact-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cm-title">
     <div class="modal-card compact">
       <div class="modal-top">

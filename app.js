@@ -616,18 +616,20 @@ const heroBg = document.getElementById("hero-bg");
 const navToggle = document.getElementById("nav-toggle");
 const navLinks = document.getElementById("nav-links");
 
-navToggle.addEventListener("click", () => {
-  const open = navLinks.classList.toggle("open");
-  header.classList.toggle("menu-open", open);
-  navToggle.setAttribute("aria-expanded", String(open));
-});
-navLinks.querySelectorAll("a").forEach((a) =>
-  a.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    header.classList.remove("menu-open");
-    navToggle.setAttribute("aria-expanded", "false");
-  })
-);
+if (navToggle && navLinks) {
+  navToggle.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    header.classList.toggle("menu-open", open);
+    navToggle.setAttribute("aria-expanded", String(open));
+  });
+  navLinks.querySelectorAll("a").forEach((a) =>
+    a.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      header.classList.remove("menu-open");
+      navToggle.setAttribute("aria-expanded", "false");
+    })
+  );
+}
 
 let ticking = false;
 function onScroll() {

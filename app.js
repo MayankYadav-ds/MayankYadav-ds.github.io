@@ -696,6 +696,7 @@ const PROMPT_ANSWERS = {
 };
 
 function renderComposerAnswer(keyOrQuery) {
+  if (!composerTag || !composerText || !composerActions || !composerResponse) return;
   const q = keyOrQuery.toLowerCase();
   let answer = PROMPT_ANSWERS[q];
   if (!answer) {
@@ -726,26 +727,33 @@ function renderComposerAnswer(keyOrQuery) {
   composerResponse.hidden = false;
 }
 
-composerForm.addEventListener("submit", (e) => {
-  e.preventDefault();
-  renderComposerAnswer(composerInput.value.trim() || "projects");
-});
-
-composerInput.addEventListener("keydown", (e) => {
-  if (e.key === "Enter" && !e.shiftKey) {
+if (composerForm) {
+  composerForm.addEventListener("submit", (e) => {
     e.preventDefault();
     renderComposerAnswer(composerInput.value.trim() || "projects");
-  }
-});
+  });
+}
 
-document.getElementById("composer-close").addEventListener("click", () => {
-  composerResponse.hidden = true;
-});
+if (composerInput) {
+  composerInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      renderComposerAnswer(composerInput.value.trim() || "projects");
+    }
+  });
+}
+
+const composerCloseBtn = document.getElementById("composer-close");
+if (composerCloseBtn && composerResponse) {
+  composerCloseBtn.addEventListener("click", () => {
+    composerResponse.hidden = true;
+  });
+}
 
 document.querySelectorAll("[data-prompt]").forEach((btn) => {
   btn.addEventListener("click", () => {
     const key = btn.getAttribute("data-prompt");
-    composerInput.value = btn.textContent.trim();
+    if (composerInput) composerInput.value = btn.textContent.trim();
     renderComposerAnswer(key);
   });
 });
